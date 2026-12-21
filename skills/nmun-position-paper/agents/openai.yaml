@@ -1,0 +1,4 @@
+interface:
+  display_name: "NMUN Position Paper"
+  short_description: "Write a position paper together, step by step"
+  default_prompt: "Use $nmun-position-paper with my Background Guide and delegation. Go through the guide with me, help me choose sources and ask for my decisions before you draft."

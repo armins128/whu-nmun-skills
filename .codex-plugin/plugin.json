@@ -1,0 +1,20 @@
+{
+  "name": "whu-mun",
+  "version": "1.2.0",
+  "description": "An English-language NMUN conference companion for research, coalition mapping, speeches, procedure, negotiation and collaborative drafting.",
+  "author": {
+    "name": "Armin Samadi"
+  },
+  "repository": "https://github.com/armins128/whu-nmun-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "WHU-MUN",
+    "shortDescription": "Prepare for NMUN and work through committee decisions",
+    "category": "Education & Research",
+    "defaultPrompt": [
+      "Help me prepare my delegation for committee.",
+      "What motion can I make right now?",
+      "Review the terms our working group negotiated."
+    ]
+  }
+}

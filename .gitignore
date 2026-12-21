@@ -1,0 +1,20 @@
+# Local drafts and research
+*.pdf
+*.tex
+paper.json
+research.md
+!references/research.md
+revision-*/
+output/
+*.aux
+*.log
+*.synctex.gz
+
+# Local environment
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+Thumbs.db
+desktop.ini
